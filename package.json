@@ -1,0 +1,15 @@
+{
+  "name": "gradelens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-assisted exam cover-sheet grading, transliteration-aware fuzzy matching, batch audit mode, and multi-format export (Excel, CSV, Google Sheets).",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "bun run scripts/dev.ts",
+    "dev:server": "bun run --cwd server dev",
+    "dev:client": "bun run --cwd client dev",
+    "build": "bun run --cwd client build && bun run --cwd server build",
+    "start": "bun run --cwd server start",
+    "test": "bun test server/src/__tests__"
+  }
+}
