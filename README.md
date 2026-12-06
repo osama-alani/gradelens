@@ -6,6 +6,16 @@ GradeLens turns messy real-world grading workflows — printed attendance roster
 
 ---
 
+## The Story Behind GradeLens
+
+This project started after watching friends who work at universities as lecturers and teaching assistants spend hours manually copying and double-checking exam grades from stacks of paper cover sheets into spreadsheets. Doing this by hand across hundreds of students is exhausting and easy to get wrong — especially with handwritten names, inconsistent English transliterations, and papers mixed across different lab groups.
+
+I decided to build a lightweight tool to automate the repetitive parts while keeping the instructor fully in control of verification. When we tested it on a real grading workflow, the accuracy and time savings were remarkable — turning hours of tedious manual entry and auditing into a few minutes of guided review.
+
+**Why Google Gemini by default?** During testing, Google's Gemini vision models delivered outstanding accuracy on real-world handwritten exam sheets and printed rosters while remaining extremely affordable — and even free within generous API tier limits. GradeLens also supports OpenAI vision models (BYOK) so you can use whichever provider you prefer.
+
+---
+
 ## Workflow Architecture
 
 ```mermaid
